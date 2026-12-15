@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Excercise 5</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+    </style>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+        }
+
+        header {
+            background-color: aqua;
+            padding: 15px;
+            font-weight: bolder;
+            font-family: "Poppins", sans-serif;
+            position: sticky;
+            top: 0;
+        }
+
+        li {
+            list-style: none;
+            display: inline;
+            padding: 15px;
+        }
+
+        .boxes {
+            background-color: blueviolet;
+            height: 800px;
+            border: 2px solid white;
+            display: flex;
+        }
+
+        .boxes div {
+            border: 2px solid black;
+            height: 500px;
+            width: 500px;
+            margin: auto;
+        }
+
+        .box1 {
+            background-color: green;
+        }
+
+        .box2 {
+            background-color: cyan;
+        }
+
+        .content {
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 45px;
+        }
+
+        .img-placeholder{
+            padding: 5px;
+            height: 35px;
+            width: 35px;
+            background-color: green;
+            border-radius: 100px;
+            position: fixed;
+            bottom: 0;
+            right: 0;
+            float: right;
+            margin: 15px;
+        }
+        img{
+            object-fit: fill;
+            height: 35px;
+            border-radius: 100px;
+        }
+        footer{
+            height: 250px;
+            padding: 25px;
+        }
+        footer label{
+            display: block;
+            padding: 15px;
+        }
+        footer textarea{
+            width: 1550px;
+            text-align: top;
+            height: 200px;
+            margin-left: 18px;
+            resize: none;
+            font-size: 18px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li>Home</li>
+                <li>Services</li>
+                <li>About</li>
+                <li>Contact us</li>
+            </ul>
+        </nav>
+    </header>
+    <div class="boxes">
+        <div class="box1"></div>
+        <div class="box2"></div>
+    </div>
+    <div class="content">
+        <h1>Welcome to Web Development Express/Course</h1>
+    </div>
+    <a class="img-placeholder" href="https://web.whatsapp.com/">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvAGProaVt2XFOT3KKEIcZ92_ELVP4juVZaTEfHiX43g&s=10"
+            alt="" >
+    </a>
+    <footer>
+        <label for="Review">Write The Feedback</label>
+        <textarea type="text" placeholder="Write a Review About the Course" id="Review"></textarea>
+    </footer>
+</body>
+
+</html>

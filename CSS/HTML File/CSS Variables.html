@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Variables</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+        }
+
+        /* var acted in CSS same as Other programming language and :root this is used to create global variables which you can use anywhere in css style.
+        when it is usefull: when you want to give same property in many elements or class again and again then you can use it . or to manipulate the color theme */
+        
+        :root{
+            --colour: rgb(96, 96, 235);
+            --seccolor: rgb(210, 210, 75);
+            --borderColor: black;
+            --defpad: 10px;
+            --fontFamily: Arial;
+        }
+        .menu{
+            background-color: var(--colour,white);
+        }
+        .menu li:first-child{
+            border: 2px solid var(--borderColor);
+        }
+        .menu li{
+            background-color: var(--seccolor,gray);
+            padding: var(--defpad);
+        }
+        ul{
+            list-style: circle;
+            list-style-position: inside;
+            font-family: var(--fontFamily);
+        }
+    </style>
+</head>
+<body>
+    <div class="menu">
+        <ul>
+            <li>Menu</li>
+            <li>Plans</li>
+            <li>Contact</li>
+        </ul>
+    </div>
+</body>
+</html>

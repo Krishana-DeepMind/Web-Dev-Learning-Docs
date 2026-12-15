@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>images</title>
+</head>
+<body>
+    <img src="images/image1.png" width="300" alt="">
+    <picture>
+        <source media="(min-width: 1000px)" srcset="https://images.pexels.com/photos/18148936/pexels-photo-18148936.jpeg">
+        <source media="(min-width: 700px)" srcset="images/image1.png" width="360px">
+        <img src="https://images.pexels.com/photos/18148936/pexels-photo-18148936.jpeg"  alt="No image"
+        width="400">
+    </picture>
+
+    <img src="./images/image1.png" usemap="#image-map">
+
+    <map name="image-map">
+    <area onclick="one()" alt="" title="" href="" coords="209,588,446,643" shape="rect">
+    <area onclick="two()" alt="" title="" href="" coords="460,587,670,643" shape="rect">
+<script>
+    function one() {
+        alert("This is Function One");
+    }
+    function two(){
+        alert("This is Function two");
+    }
+</script>
+</map>
+</body>
+</html>

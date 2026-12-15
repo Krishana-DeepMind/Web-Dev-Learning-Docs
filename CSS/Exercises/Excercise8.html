@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Excercise 8 Animations</title>
+    <style>
+        .container{
+            width: 55vw;
+            height: 80vh;
+            border: 2px solid black;
+            background-color: aqua;
+        }
+        .ball{
+            border: 2px solid black;
+            width: 56px;
+            background-color: brown;
+            height: 56px;
+            border-radius: 70px;
+            position: relative;
+            top: 91%;
+            left: 0;
+            animation: bounce 8s linear 2s infinite none;
+        }
+        @keyframes bounce {
+            0%{
+                transform: translate(0,0);
+            }
+            12.5%{
+                transform: translate(6.25vw,-150px);
+            }
+            25%{
+                transform: translate(12.5vw,0);
+            }
+            37.5%{
+                transform: translate(18.75vw,-150px);
+            }
+            50%{
+                transform: translate(25vw,0);
+            }
+            62.5%{
+                transform: translate(31.25vw,-150px);
+            }
+            75%{
+                transform: translate(37.5vw,0);
+            }
+            87.5%{
+                transform: translate(43.75vw,-150px);
+            }
+            100%{
+                transform: translate(50vw,0);
+            }
+        }
+    </style>
+</head>         
+<body>
+    <div class="container">
+        <div class="ball">
+
+        </div>
+    </div>
+</body>
+</html>

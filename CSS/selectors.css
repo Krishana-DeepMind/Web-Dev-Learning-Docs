@@ -1,0 +1,36 @@
+/* Universal Selector */
+* {
+    font-family: monospace;
+}
+/* Element Selectors */
+body {
+    font-size: 24px;
+}
+p {
+    color: purple;
+}
+/* Class Selector */
+.green {
+    background-color: greenyellow;
+}
+/* ID Selector */
+#italic {
+    font-style: italic;
+}
+/* Grouping Selector */
+.blue, .para{
+    color: blue;
+}
+/* Descendent Selector */
+p span {
+    text-transform: uppercase;
+    background-color: gold;
+}
+/* Child Selectors */
+article>h2 {
+    font-style: italic;
+}
+/* Adjacent Sibling Selector */
+h2+p {
+    font-weight: bold;
+}

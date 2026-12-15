@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Float & Clear</title>
+    <style>
+        .cards{
+            border: 2px solid black;
+            display: flow-root;
+            width: 500px;
+        }
+        .card{
+            border: 2px solid red;
+        }
+        img{
+            /* for floating the image on left  */
+            float: left; 
+            /* for floating the image on right  */
+            float: right;
+        }
+        .card:nth-child(3){
+            /* for not allowing img to float on right  */
+            clear: right;
+            /* for not allowing img to float on left */
+            clear: left;
+            /* for not allowing img to float neither on left nor on right  */
+            clear: both;
+        }
+    </style>
+</head>     
+<body>
+    <div class="cards">
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/049/855/708/small/nature-background-high-resolution-wallpaper-for-a-serene-and-stunning-view-free-photo.jpg" alt="" width="350px" height="350px">
+        <div class="card">Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, totam quod, ipsa voluptates sapiente quas dolorem earum tempore expedita, magni ad.</div>
+        <div class="card">Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi perspiciatis repellendus non dolor culpa debitis officia nemo temporibus fugit fugiat sint distinctio ad, sequi quod nesciunt impedit earum at nihil dolorem molestias optio doloremque, saepe placeat. Ipsa totam necessitatibus quam esse architecto sunt, quasi nesciunt fuga omnis hic consequuntur cumque tempora sed neque impedit. Molestias fugiat quaerat unde ab earum accusamus, amet, facilis, voluptatem corrupti rerum magnam ullam natus harum perspiciatis. Obcaecati itaque ducimus illo?</div>
+        <div class="card">Thank You !</div>
+    </div>
+</body>
+</html>

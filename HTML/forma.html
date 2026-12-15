@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+    <style>
+        body {
+            background-color: gray;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <h1>Forms in HTML</h1>
+    <form action="https://httpbin.org/post" method="post" accept-charset="UTF-8" enctype="" autocomplete="off">
+        <label for="fname">First Name</label>
+        <input type="text" placeholder="First Name" id="fname" name="fname" autocapitalize="sentences"> <br/>
+        <label for="lname">Second Name</label>
+        <input type="text" placeholder="Last Name" id="lname" name="lname" autocapitalize="sentences"> <br/>
+        <label for="Editors">Select Editors</label>
+        <select name="Editors" id="Editors">
+            <option value="vscode">vscode</option>
+            <option value="sublime">sublime</option>
+            <option value="zed">zed</option>
+        </select> <br/>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>

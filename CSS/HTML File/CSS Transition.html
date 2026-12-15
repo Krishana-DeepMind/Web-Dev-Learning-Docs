@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Transition</title>
+    <style>
+        .container{
+            border: 2px solid black;
+            width: 40vw;
+            height: 40vh;
+        }
+        .box{
+            background-color: aqua;
+            width: 10%;
+            height: 20%;
+            /* transition-property: transform, background-color;
+            transition-duration: 3s;
+            transition-timing-function: ease-in-out;
+            transition-delay: 1s; */
+            transition: transform 3s ease-in 1s; 
+            /* in one line the transition property can be given but the order matter property | duration | timing function | delay */
+        }
+        .transform{
+            transform: translate(80%,60%) scaleY(1.5);
+            background-color: blueviolet;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box transform"></div>
+    </div>
+</body>
+</html>

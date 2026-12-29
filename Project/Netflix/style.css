@@ -160,7 +160,7 @@ nav img {
 .slider {
     display: flex;
     padding-left: 30px;
-    gap: 20px;
+    gap: 30px;
     margin-top: 30px;
     overflow-x: auto;
     overflow-y: hidden;
@@ -198,4 +198,45 @@ nav img {
     -webkit-text-stroke: 9px white;
 
     z-index: -1;
+}
+.advantages h2{
+    padding: 10px;
+    margin: 40px 0px;
+}
+.adv-card{
+    width: 80vw;
+    border: none;
+    display: grid;
+    margin: 10px 0px;
+    gap: 15px;
+    grid-template-columns: repeat(4,1fr);
+    justify-content: center;
+}
+.advcard{
+    padding: 10px;
+    border-radius: 10px;
+    height: 250px;
+    border: none;
+    background-color: rgba(22, 10, 75, 0.521);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    /* justify-content: center; */
+}
+.advcard .title{
+    font-size: 22px;
+    font-weight: 550;
+    margin: 10px;
+}
+.advcard .para{
+    margin: 10px;
+    color: darkgray;
+}
+.svg{
+    margin-top: 40px;
+    position: absolute;
+    right: 0px;
+    bottom: 0px;
+    top: 20px;
+    align-self: flex-end;
 }

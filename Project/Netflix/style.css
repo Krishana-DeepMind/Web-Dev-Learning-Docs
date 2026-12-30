@@ -240,3 +240,29 @@ nav img {
     top: 20px;
     align-self: flex-end;
 }
+.faq{
+    margin-top: 50px;
+    margin-bottom: 20px;
+}
+.faq-btn{
+    width: 80vw;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    font-size: 25px;
+    font-weight: 100;
+    background-color: rgb(85, 83, 83);
+    border: none;
+    color: white;
+    padding: 20px;
+    margin: 10px 0px;
+    justify-content: space-between;
+}
+.faq-btn:hover{
+    background-color: rgb(99, 95, 95);
+    cursor: pointer;
+}
+.fa-plus{
+    font-weight: normal;
+    font-size: 28px;
+}

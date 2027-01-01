@@ -117,7 +117,7 @@ nav img {
 
 .get-started {
     display: flex;
-    gap: 05px;
+    gap: 10px;
 }
 
 .get-started input {
@@ -265,4 +265,35 @@ nav img {
 .fa-plus{
     font-weight: normal;
     font-size: 28px;
+}
+.down-email{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 75px;
+    gap: 20px;
+    font-size: 18px;
+}
+.down-get-started {
+    display: flex;
+    gap: 15px;
+}
+
+.down-get-started input {
+    width: 38vw;
+    padding: 18px 15px 18px 16px;
+    background-color: rgb(12, 12, 12);
+    border: white;
+    color: white;
+}
+
+.down-btn-get-started {
+    width: 200px;
+    height: 50px;
+    font-size: 22px;
+    background-color: red;
+    color: white;
+    border: none;
+    font-weight: 700;
+    cursor: pointer;
 }
